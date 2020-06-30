@@ -1,0 +1,7 @@
+I work for a company who supply, install and support various different systems within the telephony sector. Recently we've had an increase in customers scanning the systems we have supplied for vulnerabilities. They're finding them and want to reduce and eliminate them where possible which is understandable.
+
+So far, our business line has been that if a vulnerability is identified, we will resolve it as part of the support contract as we're treating it as a fault. However, this does conflict with our chargeable work. We don't supply software upgrades to add features free of charge, should we continue to in order to resolve vulnerabilities?
+
+There is also the added complication that the manufacturer that we purchase equipment from will 'bulk buy' a batch of hardware and then use it until it runs out. Potentially this may take a time and as we all know, life moves on and sometimes hardware gets left behind. We've encountered the situation where hardware is no longer supported by the manufacturer and fixes aren't available for a 2-3 year old system. With a supported life of 5 years, who is then responsible for resolving this issue?
+
+The stance currently is that hardware and its associated software isn't treated as one and that if your system has an issue that we can't resolve, that's unfortunate. I hope that customers start to look more closely at what they're purchasing and what support is available to them. Long term, they're going to lose out.
