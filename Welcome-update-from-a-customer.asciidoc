@@ -1,0 +1,18 @@
+It's unusual to get RCA from a customer following a fault. This was a bit of an interesting scenario and one we are seeing more.
+
+Us - Our customer - Their customer - the actual customer that the system is being provided/delivered to.
+
+What you have is the end customer, they outsource the contract to an overall management company who sub out different bits such as voice and data. We get a specialist section of the voice contract via the voice company who are out customer. In this instance, the voice company are also a manufacturer as well as a maintainer.
+
+What happened was that we have delivered a project to the actual customer which is part of a massive refresh of their technology. During this project we tested where possible with the services that were in place, some weren't or weren't working correctly so limited testing was conducted. Exclusions were noted by all parties and accepted. The end customer has decided that they want some additional functionality that wasn't part of the project scope, configured this and it hasn't worked, the impact of this was it stopped some of their phones from working as they need.
+
+The functionality that we've delivered is fairly inert, it doesn't do much but receive an input. To do this it does need to interact with other services but only to tell them we exist and need data from them. When our system was told to monitor this new device it stopped it from working, remove our configuration and it started working again correctly. Therefore, a case was raised with us for investigation.
+
+I handled the case, as it wasn't something that was covered as the project straight away the disclaimer was made that this may not be covered by their support contract was stated. We've also limited remote access and site visits are unlikely due to the customers business so we're limited to what we can do. Knowing the software and what it does I also made it clear that it was unlikely that it'd be our system that was the issue. Informally I also contacted our manufacturer to run the issue past them to get their take, they agreed that this wasn't something they could cause.
+
+Pushed back to our customer (not the end customer) for investigation they've managed to identify the issue. They've found that a 3rd party system isn't handling the data correctly and not releasing a function when it should do. They've had a change made within the options to allow this and have said the issue is now resolved. They've also told us what it was which is very unusual but very welcome as we can record this and also spread awareness.
+
+What should have been done differently? The end customer shouldn't have rolled this function out without testing it first, they rolled it out to all devices and lost a significant capability within their business until it was removed. Why did this happen? Well.. the end customer has devolved the responsibility for managing the software we've provided to a none technical team who aren't experienced in telephony or even change management which would have helped. Could I have done anything differently? No, I don't believe I could that would have been constructive. Sometimes you need to be confident in your knowledge and push back faults which aren't yours to own.
+
+Tim
+28/07/2020
