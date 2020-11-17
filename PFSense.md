@@ -1,0 +1,11 @@
+Having seen that updates are slowing down, some issues are being seen on newer routers and also new features are being released that my router isn't receiving I decided that it's time to change. I'm also interested to see what's trying to hit my IP, protecting my family and having a tinker.
+
+I've 150 down/30 up (Mbps) from my ISP who are one of the better in the UK with the option to go up to 900Mbps. It's unlikely that I'd ever need that much throughput (there is a 500Mbps option) so didn't need a top end system but needed the ability to handle an increase if prices change and it becomes attractive (currently an additional £7p/m which is £84 a year, I've got other things to buy!).
+
+Chose a PFSense Netgate SG-2100 as it could handle up to 800Mbps which gives me options. It also has a number of features that I'm interested in (IDS/IPS) and you can add a LTE module. I use to have a LTE modem in my router so this is of interest, although I'm not sure I'm ready to pay for another SIM contract, if my internet goes down I can turn to my phone which has 100Gb download allowance. @NotAMeadow has a similar model and is happy with it, there are also others who recommend them.
+
+Another feature was that there was the ability to handle a fibre connection. A quick Google didn't really help out (knowledge gap on my part as well) and I had written this off. Few tweets about what I was trying to do and @Rasqu_ came to my aid pointing out that the SFP (Small factory-form pluggable) is a socket in which you can plug modules into. I'd already checked the fibre termination which is a Subscriber Connector (SC), I now need to get myself the appropriate (single channel) module to plug in. Another purchase to be made.
+
+I've got some Cat 6 patch leads on the way to replace what I'm currently using, some of which are old and hand made (@SwiftOnSecurity's advice!). I also need to purchase a USB C Network Adaptor as my work laptop only has a 100Mb socket and my personal laptop only has WLAN. It'll be interesting to see the difference to the 5Ghz WiFi.
+
+More to come as it happens.
