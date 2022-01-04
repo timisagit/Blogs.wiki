@@ -1,7 +1,0 @@
-Well, an expensive mistake. Do your research before jumping in with excitement. What others can do online, doesn't mean that it's possible for you.
-
-My intention was that I could replace my BT ONT by connecting the incoming fibre straight into the PFSense box. Physically this isn't a problem, the connection is terminated in SC so I purchased a SC to LC convertor, a LC-LC piece of fibre (I didn't read the connection gender so didn't need this) and a LC single mode SFP from www.fs.com, great service from them. Use their chat if you need anything as it's a person not a bot with experience.
-
-So what went wrong? In the UK the majority of our commercial network providers use their own NTE. You then connect your routing equipment to this. I saw that someone in Canada was able to connect their own and thought I could to. BT residential copper systems will allow you to use your own modem, not fibre though. The system in the UK is called GPON, first issue is that I had the wrong fibre SFP. Second issue is that the serial number of the SFP is registered within the network providers database, Openreach in my case. I can't change this and I can't spoof it so am stuck with what I've got.
-
-Not a problem apart from I've lost the money that I've paid for the parts which is my own fault. Long term this may change but until fibre becomes more prevalent it's unlikely to. Moving forward, the PFSense is online and routing. Configuration now starts.
